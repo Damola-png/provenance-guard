@@ -1,0 +1,41 @@
+[
+  {
+    "content_id": "7f6df76b-585a-4f7a-9d6e-0df9871b28be",
+    "creator_id": "test-user-1",
+    "timestamp": "2026-06-30T20:28:11.360569+00:00",
+    "attribution": "likely_human",
+    "confidence": 0.2,
+    "llm_score": 0.2,
+    "stylo_score": null,
+    "label": "placeholder \u2014 full labels in M5",
+    "status": "classified",
+    "appeal_reasoning": null,
+    "appeal_timestamp": null
+  },
+  {
+    "content_id": "9f37f97e-49b5-4fa5-9b71-9c36feac6948",
+    "creator_id": "test-ai",
+    "timestamp": "2026-06-30T20:37:03.482062+00:00",
+    "attribution": "uncertain",
+    "confidence": 0.6906,
+    "llm_score": 0.8,
+    "stylo_score": 0.4873,
+    "label": "\ud83d\udd0d Attribution Unclear\nOur system could not confidently determine whether this content was written by a human or AI.\nConfidence: 69% \u00b7 This content will remain visible. If you believe this label is incorrect, you can appeal.",
+    "status": "under_review",
+    "appeal_reasoning": "I wrote this myself for a college essay. I am a non-native English speaker and my writing tends to be formal.",
+    "appeal_timestamp": "2026-06-30T20:38:14.322011+00:00"
+  },
+  {
+    "content_id": "29e2268c-ae32-4f5f-9ad2-efa09d819e51",
+    "creator_id": "test-human",
+    "timestamp": "2026-06-30T20:37:18.508168+00:00",
+    "attribution": "likely_human",
+    "confidence": 0.2761,
+    "llm_score": 0.2,
+    "stylo_score": 0.4173,
+    "label": "\u2705 Human-Written Content\nOur system found strong indicators that this content was written by a person.\nConfidence: 72% \u00b7 Attribution is based on automated analysis and may not be perfect.",
+    "status": "classified",
+    "appeal_reasoning": null,
+    "appeal_timestamp": null
+  }
+]
